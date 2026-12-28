@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Derby Store — Live the Derby. Own the Moment.</title>
+<meta name="description" content="Derby Store — football kits, hoodies, T-shirts and accessories, with name and number printing. Cash on delivery or CliQ.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Derby Store — Football Culture">
+<meta property="og:description" content="Where football passion meets everyday style.">
+<meta property="og:image" content="img/h/duo-l.webp">
+<link rel="icon" href="img/emblem.png">
+<link rel="preload" href="img/emblem.png" as="image">
+<link rel="preload" href="img/lettering-black.webp" as="image">
+<link rel="preload" href="fonts/heros-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="white.css">
+<link rel="stylesheet" href="store.css">
+<script>
+  (function (d) { d.classList.add('js');
+    try { if (localStorage.getItem('derby-language') === 'ar') { d.lang = 'ar'; d.dir = 'rtl'; } } catch (e) {}
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('rm', 'ready'); else d.classList.add('intro');
+  })(document.documentElement);
+</script>
+</head>
+<body>
+
+<div class="veil" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <button class="hdr__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav class="hdr__nav" data-ta="aria-label:nav.main">
+    <a href="#/kits" data-t="nav.kits"></a><a href="#/hoodies" data-t="nav.hoodies"></a><a href="#/t-shirts" data-t="nav.tshirts"></a><a href="#/accessories" data-t="nav.accessories"></a><a href="#/world-cup" data-t="nav.worldcup"></a><a href="#/offers" data-t="nav.offers"></a>
+  </nav>
+  <div class="hdr__end">
+    <button class="hdr__lang" type="button" data-lang data-ta="aria-label:lang.aria"><span data-t="lang.switch"></span></button>
+    <button class="hdr__bag" type="button" data-open-cart data-ta="aria-label:bag.open"><span data-t="bag"></span><b class="bag-count" data-bag-count>0</b></button>
+  </div>
+  <a class="logo" id="logo" href="#/" data-ta="aria-label:nav.home"><span class="logo__in"><img src="img/emblem.png" alt="" width="322" height="370"><img src="img/lettering-black.webp" alt="" width="555" height="370"></span></a>
+</header>
+<div class="menu" id="menu" hidden></div>
+
+<div id="top">
+<main id="home">
+<section class="hero" id="hero" aria-labelledby="hero-h">
+  <div class="campaign" id="campaign" role="img" data-ta="aria-label:hero.alt2"></div>
+  <div class="hero__copy">
+    <h1 class="hero__title" id="hero-h" data-th="hero.title"></h1>
+    <a class="hero__cta" href="#/products"><span data-t="hero.cta1"></span><i aria-hidden="true"></i></a>
+  </div>
+  <button type="button" class="hero__pause" id="hero-pause"><svg viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path class="pa" d="M1 0h3v14H1zM8 0h3v14H8z"/><path class="pl" d="M1 0l11 7-11 7z"/></svg></button>
+</section>
+
+<div id="home-a"></div>
+<div id="home-rack">
+<!-- 1 · the whole collection on one rail -->
+<section class="collection" id="collection" aria-labelledby="col-h">
+  <header class="col__head rv"><h2 id="col-h" class="h2" data-t="col.label"></h2></header>
+  <div class="rack" id="rack" dir="ltr"></div>
+  <div class="card" id="card" aria-live="polite"></div>
+</section>
+
+</div>
+<p class="toroom rv"><a class="lnk" href="#/hoodies" data-t="h.seehoodies"></a></p>
+<div id="home-b"></div>
+<section class="discover" id="discover" aria-labelledby="dis-h">
+  <h2 id="dis-h" class="h2 rv" data-th="dis.title"></h2>
+  <div class="feat">
+    <article class="rv"><h3 data-t="dis.1.h"></h3><p data-t="dis.1.p"></p></article><article class="rv"><h3 data-t="dis.2.h"></h3><p data-t="dis.2.p"></p></article><article class="rv"><h3 data-t="dis.3.h"></h3><p data-t="dis.3.p"></p></article><article class="rv"><h3 data-t="dis.4.h"></h3><p data-t="dis.4.p"></p></article>
+  </div>
+</section>
+</main>
+
+<main id="hoodies-view" hidden>
+<header class="room"><h1 class="mega" data-t="nav.hoodies"></h1></header>
+<div id="hoodies-rack"></div>
+<!-- 2 · closer: two editions, the rail comes in from the right -->
+<section class="disp disp--jordan" id="hoodies-special" aria-labelledby="jo-h">
+  <header class="disp__head rv"><h2 id="jo-h" class="h2" data-p="jordan-heritage-second|name"></h2><p data-p="jordan-heritage-first|desc"></p></header>
+  <img class="disp__man rv" src="img/m/heritage-hoodie.webp" alt="" width="759" height="1173" loading="lazy" decoding="async">
+  <div class="stage" dir="ltr"><div class="rail rail--right"></div><div class="at1" data-hang="jordan-heritage-first"></div><div class="at2" data-hang="jordan-heritage-second" data-view="back"></div></div>
+  <div class="plates">
+    <div class="plate rv"><h3 data-p="jordan-heritage-first|ed"></h3><p class="price" data-p="jordan-heritage-first|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="jordan-heritage-first" data-t="sec.see"></button></p></div>
+    <div class="plate rv"><h3 data-p="jordan-heritage-second|ed"></h3><p class="price" data-p="jordan-heritage-second|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="jordan-heritage-second" data-t="sec.see"></button><button type="button" class="lnk" data-flip="jordan-heritage-second" data-t="sec.flip"></button></p></div>
+  </div>
+</section>
+
+<!-- 3 · the rail runs wall to wall behind the person wearing it -->
+<section class="disp disp--madrid" id="hoodies-madrid" aria-labelledby="ma-h">
+  <header class="disp__head rv"><h2 id="ma-h" class="h2" data-t="nav.madrid"></h2></header>
+  <div class="stage" dir="ltr"><div class="rail"></div><div class="at1" data-hang="real-madrid-black-2425"></div><div class="at2" data-hang="real-madrid-hala-white" data-view="back"></div></div>
+  <img class="disp__man rv" src="img/m/madrid-hoodie.webp" alt="" width="604" height="893" loading="lazy" decoding="async">
+  <div class="plates">
+    <div class="plate rv"><h3 data-p="real-madrid-black-2425|name"></h3><p class="plate__e" data-p="real-madrid-black-2425|ed"></p><p class="price" data-p="real-madrid-black-2425|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="real-madrid-black-2425" data-t="sec.see"></button><button type="button" class="lnk" data-flip="real-madrid-black-2425" data-t="sec.flip"></button></p></div>
+    <div class="plate rv"><h3 data-p="real-madrid-hala-white|name"></h3><p class="plate__e" data-p="real-madrid-hala-white|ed"></p><p class="price" data-p="real-madrid-hala-white|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="real-madrid-hala-white" data-t="sec.see"></button><button type="button" class="lnk" data-flip="real-madrid-hala-white" data-t="sec.flip"></button></p></div>
+  </div>
+</section>
+
+<!-- 4 · one piece, alone -->
+<section class="disp disp--barca" id="hoodies-barcelona" aria-labelledby="ba-h">
+  <div class="stage" dir="ltr"><div class="rail rail--left"></div><div class="at1" data-hang="barcelona-midnight-gold-2526"></div></div>
+  <div class="disp__side">
+    <h2 id="ba-h" class="h2 rv" data-t="nav.barca"></h2>
+    <div class="plate rv"><h3 data-p="barcelona-midnight-gold-2526|ed"></h3><p class="plate__d" data-p="barcelona-midnight-gold-2526|desc"></p><p class="price" data-p="barcelona-midnight-gold-2526|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="barcelona-midnight-gold-2526" data-t="sec.see"></button><button type="button" class="lnk" data-flip="barcelona-midnight-gold-2526" data-t="sec.flip"></button></p></div>
+  </div>
+  <img class="disp__man rv" src="img/m/barca-hoodie.webp" alt="" width="707" height="1000" loading="lazy" decoding="async">
+</section>
+
+</main>
+
+<main id="view" hidden></main>
+</div>
+
+<footer class="ftr">
+  <img class="ftr__logo" src="img/lettering-black.webp" alt="Derby Store" width="555" height="370" loading="lazy">
+  <nav class="ftr__nav" id="foot-links" data-ta="aria-label:ftr.nav"></nav>
+  <p class="ftr__c" data-t="ftr.c"></p>
+</footer>
+
+<!-- PRODUCT DETAILS -->
+<div class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pd-title" hidden></div>
+
+<!-- CART -->
+<div class="cart" id="cart" role="dialog" aria-modal="true" data-ta="aria-label:cart.title" hidden>
+  <div class="cart__veil" data-close-cart></div>
+  <aside class="cart__panel">
+    <div class="cart__top"><h2 data-t="cart.title"></h2><button type="button" class="x" data-close-cart data-ta="aria-label:cart.close">✕</button></div>
+    <div class="cart__items" data-cart-items></div>
+    <div class="cart__foot">
+      <div class="row"><span data-t="cart.sub"></span><b data-cart-sub></b></div>
+      <button type="button" class="btn btn--gold btn--wide" data-go-checkout><span data-t="cart.checkout"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button type="button" class="linkbtn" data-close-cart data-t="cart.continue"></button>
+    </div>
+  </aside>
+</div>
+
+<!-- CHECKOUT -->
+<div class="co" id="co" role="dialog" aria-modal="true" aria-labelledby="co-title" hidden>
+  <div class="co__in">
+    <div class="co__top"><button type="button" class="back" data-close-co data-t="co.back"></button><img src="img/lettering-black.webp" alt="Derby Store" width="555" height="370"></div>
+    <div class="co__grid" data-co-form-wrap>
+      <form class="co__form" id="co-form" novalidate>
+        <h1 id="co-title" class="h2" data-t="co.title"></h1>
+        <p class="co__lead" data-t="co.lead"></p>
+        <fieldset><legend data-t="co.delivery"></legend>
+          <label class="f"><span data-t="co.name"></span><input name="name" autocomplete="name" required minlength="3"><em></em></label>
+          <label class="f"><span data-t="co.phone"></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX" required><em></em></label>
+          <div class="f2">
+            <label class="f"><span data-t="co.city"></span><input name="city" autocomplete="address-level2" required><em></em></label>
+            <label class="f"><span data-t="co.area"></span><input name="area" autocomplete="address-level3" required><em></em></label>
+          </div>
+          <label class="f"><span data-t="co.address"></span><textarea name="address" rows="2" autocomplete="street-address" required></textarea><em></em></label>
+          <label class="f"><span><span data-t="co.notes"></span> <small data-t="co.optional"></small></span><textarea name="notes" rows="2"></textarea><em></em></label>
+        </fieldset>
+        <fieldset class="pay"><legend data-t="co.payment"></legend>
+          <label class="pay__o"><input type="radio" name="payment" value="cod"><span class="pay__c"><b data-t="co.cod"></b><small data-t="co.cod.s"></small></span></label>
+          <label class="pay__o"><input type="radio" name="payment" value="cliq"><span class="pay__c"><b data-t="co.cliq"></b><small data-cliq-note></small></span></label>
+          <em class="pay__err"></em>
+        </fieldset>
+        <button type="submit" class="btn btn--gold btn--wide" data-place><span data-t="co.place"></span></button>
+        <p class="co__err" data-co-err role="alert"></p>
+      </form>
+      <aside class="co__sum">
+        <h2 data-t="co.summary"></h2>
+        <div data-co-items></div>
+        <div class="row"><span data-t="co.sub"></span><b data-co-sub></b></div>
+        <div class="row"><span data-t="co.del"></span><b data-co-del></b></div>
+        <div class="row row--total"><span data-t="co.total"></span><b data-co-total></b></div>
+      </aside>
+    </div>
+    <div class="done" data-done hidden></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="catalogue.js"></script>
+<script src="i18n.js"></script>
+<script src="rack.js"></script>
+<script src="media.js"></script>
+<script src="shop.js"></script>
+<script src="app.js"></script>
+<script src="store.js"></script>
+</body>
+</html>
