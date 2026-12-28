@@ -21,6 +21,22 @@
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('rm', 'ready'); else d.classList.add('intro');
   })(document.documentElement);
 </script>
+<script>
+  // A picture that fails to arrive (weak signal, first minute after an update) is asked for again by itself; no broken icon meanwhile.
+  (function () {
+    var wait = [500, 1500, 3500, 7000, 15000];
+    addEventListener('error', function (e) {
+      var i = e.target; if (!i || i.tagName !== 'IMG' || i.hasAttribute('data-remote')) return;
+      var n = +(i.dataset.retry || 0); i.classList.add('img-wait'); if (n >= wait.length) return; i.dataset.retry = n + 1;
+      setTimeout(function () {
+        var q = function (u) { return u.replace(/(\.(?:webp|png))(\?r=\d+)?/g, '$1?r=' + (n + 1)); }, ss = i.getAttribute('srcset'), src = i.getAttribute('src');
+        if (ss) i.setAttribute('srcset', q(ss)); if (src) i.setAttribute('src', q(src));
+      }, wait[n]);
+    }, true);
+    document.addEventListener('load', function (e) { var i = e.target; if (i && i.tagName === 'IMG' && i.classList.contains('img-wait')) i.classList.remove('img-wait'); }, true);
+  })();
+</script>
+<style>.img-wait { opacity: 0 !important; }</style>
 </head>
 <body>
 
@@ -102,7 +118,7 @@
     <h2 id="ba-h" class="h2 rv" data-t="nav.barca"></h2>
     <div class="plate rv"><h3 data-p="barcelona-midnight-gold-2526|ed"></h3><p class="plate__d" data-p="barcelona-midnight-gold-2526|desc"></p><p class="price" data-p="barcelona-midnight-gold-2526|price"></p><p class="plate__b"><button type="button" class="lnk" data-see="barcelona-midnight-gold-2526" data-t="sec.see"></button><button type="button" class="lnk" data-flip="barcelona-midnight-gold-2526" data-t="sec.flip"></button></p></div>
   </div>
-  <img class="disp__man rv" src="img/m/barca-hoodie.webp" alt="" width="707" height="1000" loading="lazy" decoding="async">
+  <img class="disp__man rv" src="img/m/barca-smile.webp" alt="" width="590" height="1000" loading="lazy" decoding="async">
 </section>
 
 </main>

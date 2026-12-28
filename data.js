@@ -111,7 +111,7 @@ window.DERBY_HANG = {
 window.DERBY_PEOPLE = {"jordan-front": {"ar": 0.6433, "heads": 3.05, "cx": 0.506, "l": 903, "s": 530},
  "madrid-hoodie": {"ar": 0.6764, "heads": 3.645, "cx": 0.44, "l": 604, "s": 604},
  "portugal-back": {"ar": 0.64, "heads": 4.055, "cx": 0.515, "l": 999, "s": 701},
- "barca-hoodie": {"ar": 0.7071, "heads": 3.126, "cx": 0.495, "l": 1017, "s": 597},
+ "barca-smile": {"ar": 0.5903, "heads": 3.938, "cx": 0.5, "l": 830, "s": 600},
  "jordan-back": {"ar": 0.7467, "heads": 3.764, "cx": 0.512, "l": 1082, "s": 759},
  "duo": {"ar": 0.9400, "heads": 4.112, "cx": 0.5, "l": 831, "s": 640},
  "heritage-hoodie": {"ar": 0.6471, "heads": 3.665, "cx": 0.536, "l": 913, "s": 640},
@@ -123,7 +123,7 @@ window.DERBY_PEOPLE = {"jordan-front": {"ar": 0.6433, "heads": 3.05, "cx": 0.506
           k = height of the one behind against the one in front, first = who stands on the left. */
 window.DERBY_SCENES = [
  { wide: [{ id: 'jordan-back', h: .2, x: .555 }, { id: 'jordan-front', h: .3, x: .81 }], phone: { pair: ['jordan-back', 'jordan-front'], k: .84, first: 0 } },
- { wide: [{ id: 'argentina-back', h: .186, x: .56 }, { id: 'barca-hoodie', h: .285, x: .81 }], phone: { pair: ['argentina-back', 'barca-hoodie'], k: .86, first: 0 } },
+ { wide: [{ id: 'argentina-back', h: .186, x: .56 }, { id: 'barca-smile', h: .23, x: .81 }], phone: { pair: ['argentina-back', 'barca-smile'], k: .86, first: 0 } },
  { wide: [{ id: 'portugal-back', h: .19, x: .865 }, { id: 'heritage-hoodie', h: .262, x: .615 }], phone: { pair: ['portugal-back', 'heritage-hoodie'], k: .82, first: 1 } },
  { wide: [{ id: 'mbappe-back', h: .178, x: .565 }, { id: 'madrid-hoodie', h: .252, x: .79 }], phone: { pair: ['mbappe-back', 'madrid-hoodie'], k: .82, first: 0 } },
  { wide: [{ id: 'duo', h: 0.2371, x: .69 }], phone: { solo: { id: 'duo' } } }
